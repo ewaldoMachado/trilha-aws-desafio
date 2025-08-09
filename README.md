@@ -6,20 +6,20 @@
 **Responsável:** Ewaldo Machado 
 
 ## Introdução
-Este relatório, realizado por Ewaldo Machado, apresenta o processo de migração da infraestrutura on-premises da Abstergo Industries para a nuvem AWS, implantando práticas e serviços que garantam governança de custos, elasticidade e alta disponibilidade. Através de análise detalhada do consumo atual e da aplicação de ferramentas-chave da AWS, buscamos reduzir despesas operacionais, otimizar recursos e oferecer maior agilidade para atender farmácias e revendedores com custo controlado. A migração envolverá avaliação de workloads, escolha de regiões e zonas de disponibilidade para garantir alta resiliência e a adoção de um modelo híbrido durante a fase de transição, até que todas as cargas estejam estabilizadas em nuvem.
+Em um mercado cada vez mais competitivo, a capacidade de responder com agilidade às demandas de farmácias e revendedores é um diferencial estratégico para a Abstergo Industries. Reconhecendo as limitações e os custos operacionais da sua infraestrutura local, a empresa embarca em uma jornada de transformação digital, migrando suas operações críticas para a nuvem da AWS. Este relatório detalha a estratégia adotada para construir uma arquitetura moderna, focada em resiliência, escalabilidade e otimização de custos. O objetivo transcende a simples substituição de servidores; trata-se de reinventar a forma como gerenciamos dados, respondemos a picos de demanda e automatizamos processos-chave, garantindo que a Abstergo Industries não apenas reduza suas despesas, mas também fortaleça sua capacidade de inovação e serviço no setor.
 
 ## Descrição Geral do Projeto
-O projeto de implementação de ferramentas foi dividido em 3 etapas e tem como objetivo transferir aplicações web, bancos de dados e rotinas de processamento para a AWS, adotando boas práticas de arquitetura de referência (Well-Architected Framework). As etapas principais incluem:
+O projeto visa migrar a infraestrutura de TI da Abstergo Industries do ambiente local para a nuvem AWS, adotando práticas modernas de governança, elasticidade e alta disponibilidade. A iniciativa está estruturada em três etapas principais: 
+- implantação de servidores virtuais com EC2 e Auto Scaling para garantir desempenho e escalabilidade automática; 
+- utilização do Amazon RDS para bancos de dados relacionais e do Amazon S3 para armazenamento de objetos, otimizando custos e organização dos dados; 
+- adoção do AWS Lambda para automação e análise inteligente de dados em arquitetura serverless.  
 
-- Inventário e análise de dependências das aplicações locais
-- Prova de conceito em ambiente de desenvolvimento na AWS
-- Migração faseada dos servidores e dados
-- Ajuste fino de performance, segurança e custos
+O objetivo central é reduzir custos operacionais, aumentar a eficiência e proporcionar maior agilidade e resiliência aos processos da empresa, promovendo uma transição segura e eficiente para a nuvem.
 
 ## Etapas de Implementação
 #### **Etapa 1: AWS EC2 + AWS Auto Scaling**
 #### Foco da Ferramenta 
-Implemetar servidores virtuais com **EC2** a base da aplicação utilizando **Auto Scaling** para permitir que o número de instâncias EC2 cresça e diminua automaticamente conforme demanda do serviço.
+Implemetar servidores virtuais com **EC2** à base da aplicação utilizando **Auto Scaling** para permitir que o número de instâncias EC2 cresça e diminua automaticamente conforme demanda do serviço.
 
 #### Descrição de Caso de Uso
 Uma plataforma de **e-commerce** que utiliza **instancias EC2** para hospedar sua aplicação web e serviços de backend. Durante campanhas promocionais como **Black Friday**, ou **Dia das Mães**, o tráfego aumenta significativamente. O **Auto Scaling** entra em ação para iniciar novas instâncias EC2 automaticamente, garantindo que o sistema continue performando sem quedas.
@@ -74,4 +74,5 @@ Decisão mais rápida e precisa sobre distribuição de medicamentos, com menor 
 
 ## Conclusão
 Este relatório apresenta a aplicação das ferramentas de forma integrada. Com a combinação desses serviços, a **Abstergo Industries** alcançará um ambiente AWS otimizado, com governança de custos rigorosa que promovem economia direta nos gastos operacionais, e ganhos substanciais em agilidade, escalabilidade e resiliência para a empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
 
